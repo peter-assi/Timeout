@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		02DF37CB12253DC55C93DC65 /* BreakOverlayController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A4DEA2D586FA5118C87EF86 /* BreakOverlayController.swift */; };
+		27BC432235B25BECD7B78C46 /* ExerciseAnimation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3966167A7FB39ACA0727EFDB /* ExerciseAnimation.swift */; };
 		2D9178A0FF59F9F7E84F3BB5 /* LaunchAtLoginController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E8FCE635B77508201E8D /* LaunchAtLoginController.swift */; };
 		50C198464132E91D199F41FB /* MenuBarContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C30D765A32834DEDD601EBC /* MenuBarContentView.swift */; };
 		72BFD8F84E43A831F87DF97E /* CallActivityDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6250200A287DB269B16C070C /* CallActivityDetector.swift */; };
@@ -20,6 +21,7 @@
 /* Begin PBXFileReference section */
 		0F48E8FCE635B77508201E8D /* LaunchAtLoginController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchAtLoginController.swift; sourceTree = "<group>"; };
 		2A4DEA2D586FA5118C87EF86 /* BreakOverlayController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreakOverlayController.swift; sourceTree = "<group>"; };
+		3966167A7FB39ACA0727EFDB /* ExerciseAnimation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseAnimation.swift; sourceTree = "<group>"; };
 		4635DE2AC1C3DB00F089BD9D /* TimeoutApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeoutApp.swift; sourceTree = "<group>"; };
 		5C30D765A32834DEDD601EBC /* MenuBarContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarContentView.swift; sourceTree = "<group>"; };
 		5F1B8F40BF9BEC2346CB0AEF /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStore.swift; sourceTree = "<group>"; };
@@ -45,6 +47,7 @@
 				CF6DE003BAB4B5A89B7DB234 /* AppModel.swift */,
 				2A4DEA2D586FA5118C87EF86 /* BreakOverlayController.swift */,
 				6250200A287DB269B16C070C /* CallActivityDetector.swift */,
+				3966167A7FB39ACA0727EFDB /* ExerciseAnimation.swift */,
 				F05753A16FE8BA130301BEEE /* Formatting.swift */,
 				91890BE13A21F9B5D541C291 /* Info.plist */,
 				0F48E8FCE635B77508201E8D /* LaunchAtLoginController.swift */,
@@ -121,6 +124,7 @@
 				F45D4E1E446B8D0A633EEA7A /* AppModel.swift in Sources */,
 				02DF37CB12253DC55C93DC65 /* BreakOverlayController.swift in Sources */,
 				72BFD8F84E43A831F87DF97E /* CallActivityDetector.swift in Sources */,
+				27BC432235B25BECD7B78C46 /* ExerciseAnimation.swift in Sources */,
 				947F07B4BCAA97CC1E3A71FC /* Formatting.swift in Sources */,
 				2D9178A0FF59F9F7E84F3BB5 /* LaunchAtLoginController.swift in Sources */,
 				50C198464132E91D199F41FB /* MenuBarContentView.swift in Sources */,
